@@ -1,0 +1,14 @@
+# Versions used for the reported results (Apple-silicon Mac, MPS backend, Python 3.9.6)
+torch==2.8.0
+torchvision
+timm>=1.0
+scikit-learn
+scipy
+numpy
+pandas
+pillow
+matplotlib
+captum
+grad-cam        # pytorch-grad-cam
+nibabel         # KiTS23 NIfTI volumes
+shap            # qualitative SHAP figures (preliminary model only)
